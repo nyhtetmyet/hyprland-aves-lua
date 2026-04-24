@@ -13,11 +13,11 @@ cp -r .local/* ~/.local/
 
 ## Structure
 
-- `.config/hypr/` — Hyprland config (custom overrides in `custom/`)
-- `.config/illogical-impulse/` — Quickshell UI settings
-- `.config/quickshell/` — Quickshell panel/sidebar QML
-- `.config/kitty/` — Terminal
-- `.config/fish/` — Shell
-- `.config/fuzzel/` — App launcher
-- `.config/btop/`, `.config/cava/` — System monitor, audio visualizer
-- `.local/share/applications/` — Custom .desktop entries (Obsidian, Steam)
+- `.config/hypr/` -- Hyprland config (custom overrides in `custom/`)
+- `.config/illogical-impulse/` -- Quickshell UI settings
+- `.config/quickshell/` -- Quickshell panel/sidebar QML
+- `.config/kitty/` -- Terminal
+- `.config/fish/` -- Shell
+- `.config/fuzzel/` -- App launcher
+- `.config/btop/`, `.config/cava/` -- System monitor, audio visualizer
+- `.local/share/applications/` -- Custom .desktop entries (Obsidian, Steam)
