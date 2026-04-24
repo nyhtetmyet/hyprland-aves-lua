@@ -1,0 +1,24 @@
+[Default Applications]
+image/png=org.gnome.Loupe.desktop
+image/jpeg=org.gnome.Loupe.desktop
+text/html=app.zen_browser.zen.desktop
+x-scheme-handler/http=app.zen_browser.zen.desktop
+x-scheme-handler/https=app.zen_browser.zen.desktop
+x-scheme-handler/about=app.zen_browser.zen.desktop
+x-scheme-handler/unknown=app.zen_browser.zen.desktop
+x-scheme-handler/discord=vesktop.desktop
+text/x-bibtex=org.gnome.TextEditor.desktop
+text/x-tex=code.desktop
+text/plain=code.desktop
+image/webp=org.gnome.Loupe.desktop
+application/pdf=okularApplication_pdf.desktop
+inode/directory=thunar.desktop
+x-scheme-handler/terminal=kitty.desktop
+
+[Added Associations]
+image/png=org.gnome.Loupe.desktop;
+image/jpeg=org.gnome.Loupe.desktop;
+text/x-bibtex=org.gnome.TextEditor.desktop;
+text/x-tex=code.desktop;
+text/plain=code.desktop;
+image/webp=org.gnome.Loupe.desktop;

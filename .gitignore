@@ -1,0 +1,8 @@
+# Cache and runtime
+*.pyc
+__pycache__/
+.cache/
+
+# Secrets / tokens
+*.secret
+*.key
