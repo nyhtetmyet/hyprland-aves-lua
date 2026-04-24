@@ -22,6 +22,17 @@ getaudiooutput() {
 getactivemonitor() {
     hyprctl monitors -j | jq -r '.[] | select(.focused == true) | .name'
 }
+getscale() {
+    hyprctl monitors -j | jq -r '.[] | select(.focused == true) | .scale'
+}
+scale_region() {
+    # Scale slurp's logical coordinates to physical pixels for wf-recorder
+    local region="$1"
+    local scale="$(getscale)"
+    echo "$region" | awk -F'[, x]' -v s="$scale" '{
+        printf "%d,%d %dx%d\n", int($1*s+0.5), int($2*s+0.5), int($3*s+0.5), int($4*s+0.5)
+    }'
+}
 
 mkdir -p "$RECORDING_DIR"
 cd "$RECORDING_DIR" || exit
@@ -69,10 +80,11 @@ else
         fi
 
         notify-send "Starting recording" 'recording_'"$(getdate)"'.mp4' -a 'Recorder' & disown
+        scaled_region="$(scale_region "$region")"
         if [[ $SOUND_FLAG -eq 1 ]]; then
-            wf-recorder --pixel-format yuv420p -f './recording_'"$(getdate)"'.mp4' -t --geometry "$region" --audio="$(getaudiooutput)"
+            wf-recorder --pixel-format yuv420p -f './recording_'"$(getdate)"'.mp4' -t --geometry "$scaled_region" --audio="$(getaudiooutput)"
         else
-            wf-recorder --pixel-format yuv420p -f './recording_'"$(getdate)"'.mp4' -t --geometry "$region"
+            wf-recorder --pixel-format yuv420p -f './recording_'"$(getdate)"'.mp4' -t --geometry "$scaled_region"
         fi
     fi
 fi

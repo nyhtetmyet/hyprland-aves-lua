@@ -31,7 +31,7 @@
         },
         "palette": {
             "accentColor": "",
-            "type": "auto"
+            "type": "scheme-expressive"
         },
         "transparency": {
             "automatic": true,
@@ -359,7 +359,7 @@
         "updateInterval": 10000
     },
     "screenRecord": {
-        "savePath": "/home/nyhtetmyet/Videos"
+        "savePath": "/home/nyhtetmyet/Pictures/screenshots"
     },
     "screenSnip": {
         "savePath": ""
