@@ -2,7 +2,7 @@
 
 Hyprland dotfiles for Fedora + Surface Laptop, based on [end-4/dots-hyprland](https://github.com/end4/dots-hyprland) (illogical-impulse) with custom modifications.
 
-## ⚠️ Hyprland 0.57.2+ Lua Configuration
+## Hyprland 0.57.2+ Lua Configuration
 
 This config uses **Hyprland's new Lua configuration format** (required for Hyprland 0.57.2+). The old `.conf` format is deprecated.
 
