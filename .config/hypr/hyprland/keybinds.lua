@@ -61,8 +61,9 @@ hl.bind("CTRL + SUPER + P", hl.dsp.exec_cmd("hyprctl dispatch global quickshell:
 -- Screenshot, Record, OCR, Color picker, Clipboard history
 hl.bind("SUPER + V", hl.dsp.exec_cmd("qs -c " .. qsConfig .. " ipc call TEST_ALIVE || pkill fuzzel || cliphist list | fuzzel --match-mode fzf --dmenu | cliphist decode | wl-copy"), { description = "Copy clipboard history entry" }) -- [hidden] Clipboard history >> clipboard (fallback)
 hl.bind("SUPER + Period", hl.dsp.exec_cmd("qs -c " .. qsConfig .. " ipc call TEST_ALIVE || pkill fuzzel || ~/.config/hypr/hyprland/scripts/fuzzel-emoji.sh copy"), { description = "Copy an emoji" }) -- [hidden] Emoji >> clipboard (fallback)
-hl.bind("SUPER + SHIFT + S", hl.dsp.exec_cmd("hyprctl dispatch global quickshell:regionScreenshot"), { description = "Screen snip" })
-hl.bind("SUPER + SHIFT + S", hl.dsp.exec_cmd("qs -c " .. qsConfig .. " ipc call TEST_ALIVE || pidof slurp || hyprshot --freeze --clipboard-only --mode region --silent")) -- [hidden] Screen snip (fallback)
+-- hl.bind("SUPER + SHIFT + S", hl.dsp.exec_cmd("hyprctl dispatch global quickshell:regionScreenshot"), { description = "Screen snip" })
+-- hl.bind("SUPER + SHIFT + S", hl.dsp.exec_cmd("qs -c " .. qsConfig .. " ipc call TEST_ALIVE || pidof slurp || hyprshot --freeze --clipboard-only --mode region --silent")) -- [hidden] Screen snip (fallback)
+-- ^ Commented out: Custom keybinds.lua overrides this with hyprshot
 hl.bind("SUPER + SHIFT + A", hl.dsp.exec_cmd("hyprctl dispatch global quickshell:regionSearch"), { description = "Google Lens" })
 hl.bind("SUPER + SHIFT + A", hl.dsp.exec_cmd("qs -c " .. qsConfig .. " ipc call TEST_ALIVE || pidof slurp || ~/.config/hypr/hyprland/scripts/snip_to_search.sh")) -- [hidden] Google Lens (fallback)
 -- OCR
